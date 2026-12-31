@@ -37,7 +37,7 @@
 	},
 	"devDependencies": {
 		"@babel/core": "^8.1.9",
-		"@cloudflare/vite-plugin": "^1.72.4",
+		"@cloudflare/vite-plugin": "^2.2.3",
 		"@rolldown/plugin-babel": "^0.3.2",
 		"@tailwindcss/vite": "^4.3.5",
 		"@tanstack/devtools-vite": "^0.8.8",
